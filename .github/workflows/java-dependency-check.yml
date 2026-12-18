@@ -33,8 +33,8 @@ jobs:
           path: ${{ secrets.VAULT_JWT_PATH }}
           jwtGithubAudience: ${{ secrets.VAULT_JWT_AUDIENCE }}
           secrets: |
-            secret/data/github.com/organizations/camunda NEXUS_USR;
-            secret/data/github.com/organizations/camunda NEXUS_PSW;
+            secret/data/products/cambpm/ci/nexus USER | NEXUS_USR;
+            secret/data/products/cambpm/ci/nexus PASSWORD | NEXUS_PSW;
       - uses: actions/setup-java@v3
         with:
           distribution: 'temurin'
