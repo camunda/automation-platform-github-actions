@@ -10,4 +10,14 @@
       <password>${env.NEXUS_PSW}</password>
 	</server>
   </servers>
+
+  <mirrors>
+    <!-- The C7 POMs point camunda-nexus at Artifactory; send it to CI Nexus instead. Other repositories (Maven Central) stay direct. -->
+    <mirror>
+      <id>camunda-nexus</id>
+      <mirrorOf>camunda-nexus</mirrorOf>
+      <name>Camunda Nexus</name>
+      <url>https://repository.nexus.camunda.cloud/content/groups/internal/</url>
+    </mirror>
+  </mirrors>
 </settings>
